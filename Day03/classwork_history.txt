@@ -1,0 +1,222 @@
+ls
+cp file.txt copy.txt
+ls
+cat copy.txt 
+cat file1.txt 
+cp file.txt file1.txt 
+cat file1.txt 
+ls
+ls dir
+cp file.txt dir
+ls dir
+ls
+cp file.txt dir/copy.txt
+ls dir
+ls
+ls dir
+cp -r dir copy
+ls
+ls copy
+cp dir copy1
+ls
+cp -r dir dir1
+ls
+ls dir1
+ls
+ls dir2
+cp *.txt dir2
+ls dir2
+ls dir3
+cp file?.txt dir3
+ls dir3
+ls
+mv file.txt move.txt
+ls
+mv file1.txt dir
+ls
+ls dir
+ls
+mv dir1 move
+ls
+mv dir2 dir
+ls
+ls dir
+ls
+ls copy
+rmdir copy
+rm -r copy
+ls
+ls dir2
+ls
+ls dir3
+rm dir3/*
+ls
+ls dir3
+cat > numbers.txt
+cat numbers.txt 
+cat -n numbers.txt 
+cat numbers.txt 
+tac numbers.txt 
+cat numbers.txt 
+rev numbers.txt 
+cat -n numbers.txt 
+head numbers.txt 
+tail numbers.txt 
+head -5 numbers.txt 
+tail -8 numbers.txt 
+cat numbers.txt 
+sort numbers.txt 
+sort -n numbers.txt 
+cat numbers.txt 
+uniq numbers.txt 
+sort numbers.txt 
+which ls
+which gcc
+whereis ls
+whereis gcc
+cat
+cat > test.txt
+cat test.txt 
+ls
+cat move.txt 
+cat < move.txt 
+cat < move.txt > test.txt
+cat test.txt 
+ls -E
+ls -E 2> lserr.txt
+cat lserr.txt 
+ls
+ls dir
+ls /home
+ls /home dir
+ls /hom dir
+ls /hom dir > out.txt
+cat out.txt 
+ls /hom dir 2> err.txt
+cat err.txt 
+ls /hom dir > out.txt 2> err.txt
+cat out.txt 
+cat err.txt 
+ls /hom dir > both.txt 2>&1
+cat both.txt 
+sort numbers.txt 
+sort numbers.txt > sorted.txt
+cat sorted.txt 
+uniq sorted.txt 
+ls
+mv move move1
+ls
+mv move1 dir
+ls
+ls dir
+bc
+cat > input.txt
+cat input.txt 
+bc < input.txt 
+bc < input.txt > output.txt
+cat output.txt 
+bc < input.txt > output.txt 2> error.txt
+cat output.txt 
+cat error.txt 
+history
+history > history.txt
+sort numbers.txt | uniq
+cat -n numbers.txt 
+head -11 numbers.txt 
+head -11 numbers.txt | tail -7
+echo "Hello AC"
+echo "Good Morning echo "Hello AC"!"
+echo "Good Morning"
+echo "Good Morning" | tr "a-z" "A-Z"
+echo "Good Morning" | tr "A-Z" "a-z"
+echo "Good     Morning"
+echo "Good     Morning" | tr -s " "
+echo "Good     Morning" | tr -s "o"
+echo "Good     Morning" | tr -s "o "
+echo "AC MC ESD ITISS BDA PreCAT"
+echo "AC MC ESD ITISS BDA PreCAT" | cut -d " " -f1
+echo "AC MC ESD ITISS BDA PreCAT" | cut -d " " -f2
+echo "AC MC ESD ITISS BDA PreCAT" | cut -d " " -f5
+echo "AC MC ESD ITISS BDA PreCAT" | cut -d " " -f1,3,4
+echo "AC MC ESD ITISS BDA PreCAT" | cut -d " " -f3-5
+cat > students.txt
+cat > students.csv
+cat students.csv 
+cat students.csv | cut -d "," -f1
+cat students.csv | cut -d "," -f2
+cat students.csv | cut -d "," -f3
+cat students.csv | cut -d "," -f3 | uniq
+cat students.csv | cut -d "," -f3 | sort | uniq
+find -name test.txt
+find -name copy.txt
+find ~/feb2026 -name test.txt
+find ~/feb2026 -name dir
+ls
+find -type f
+find -type d
+grep "ABC" students.csv 
+grep "PQR" students.csv 
+cat > taste.txt
+vim taste.txt 
+cat taste.txt 
+grep "cake" taste.txt 
+grep "good" taste.txt 
+grep "is" taste.txt 
+grep -w "is" taste.txt 
+grep "is" taste.txt 
+grep -n "is" taste.txt 
+grep -c "is" taste.txt 
+grep -v "is" taste.txt 
+grep "Is" taste.txt 
+grep -i "Is" taste.txt 
+grep "is" taste.txt 
+grep "^is" taste.txt 
+grep "is$" taste.txt 
+grep "^is$" taste.txt 
+cat select.txt
+cat > select.txt
+grep "bg" select.txt 
+grep "bag" select.txt 
+grep "beg" select.txt 
+grep "bog" select.txt 
+grep "b[aeo]g" select.txt 
+grep "b[^aeo]g" select.txt 
+grep "b.g" select.txt 
+grep "b*g" select.txt 
+grep "b\*g" select.txt 
+grep "b[*]g" select.txt 
+grep -F "b*g" select.txt 
+fgrep "b*g" select.txt 
+cat > repeat.txt
+cat repeat.txt 
+grep "bg" repeat.txt 
+grep "bag" repeat.txt 
+grep "ba*g" repeat.txt 
+grep "ba?g" repeat.txt 
+grep -E "ba?g" repeat.txt 
+egrep "ba?g" repeat.txt 
+egrep "ba+g" repeat.txt 
+egrep "ba{3}g" repeat.txt 
+egrep "ba{6}g" repeat.txt 
+egrep "ba{3,6}g" repeat.txt 
+egrep "ba{3,}g" repeat.txt 
+egrep "ba{,6}g" repeat.txt 
+egrep "baag" repeat.txt 
+egrep "b[aa]g" repeat.txt 
+egrep "b(aa)g" repeat.txt 
+egrep "b[aa]{2}g" repeat.txt 
+egrep "b[aa]{3}g" repeat.txt 
+egrep "b(aa){2}g" repeat.txt 
+egrep "b(aa){3}g" repeat.txt 
+ls
+cd dir
+ls
+ls -i
+ls -l
+stat file1.txt 
+stat dir2
+ls -l /dev
+ls -l /var/lib/mysql
+sudo ls -l /var/lib/mysql
+cat /etc/passwd
+ls -l

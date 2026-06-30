@@ -1,0 +1,7 @@
+bg
+bag
+big
+beg
+bog
+bug
+b*g

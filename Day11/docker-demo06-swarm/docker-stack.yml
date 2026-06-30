@@ -1,0 +1,41 @@
+version: "3.9"
+
+services:
+  mysql:
+    image: mysql:8
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+    volumes:
+      - mysql-data:/var/lib/mysql
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql
+    ports:
+      - "3307:3306"
+
+  api:
+    image: products-api:latest
+    environment:
+      DB_HOST: mysql
+      DB_USER: root
+      DB_PASSWORD: rootpassword
+      DB_NAME: store
+    ports:
+      - "5000:5000"
+
+    deploy:
+      replicas: 3
+
+      restart_policy:
+        condition: any
+
+      update_config:
+        parallelism: 1
+        delay: 5s
+
+  frontend:
+    image: products-frontend:latest
+    ports:
+      - "3000:80"
+
+volumes:
+  mysql-data:
+    driver: local

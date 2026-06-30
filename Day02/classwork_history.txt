@@ -1,0 +1,48 @@
+man 7 sched
+echo $SHELL
+ps
+mkdir dir
+ls
+pwd
+mkdir dir1 dir2 dir3 dir4
+ls
+mkdir -p d1/d2/d3/d4
+ls
+ls d1
+ls d1/d2
+ls d1/d2/d3
+ls d1/d2/d3/d4
+ls -R d1
+man mkdir
+man ls
+man pwd
+ls
+rmdir dir4
+ls
+pwd
+ls
+cd dir
+pwd
+cd ~
+pwd
+cd -
+pwd
+cd .
+pwd
+cd ..
+pwd
+touch file.txt
+ls
+touch file1.txt file2.txt file3.txt
+ls
+ls -s
+cat > file.txt
+cat file.txt
+cat > file.txt
+cat file.txt
+cat >> file.txt
+cat file.txt
+ls
+rm file.txt 
+ls
+history

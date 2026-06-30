@@ -1,0 +1,3 @@
+1. Create a product backlog for your CDAC project in Atlassian Jira.
+2. Create a product backlog for a simple e-commerce application in Atlassian Jira (Refer class notes/slides). Simulate 1-2 Sprints for the same.
+3. Implement JUnit unit test cases for calculator (including divide() method). Write all possible unit test cases. Generate unit test case report (surefire) using Maven. Refer the notes PDF. 

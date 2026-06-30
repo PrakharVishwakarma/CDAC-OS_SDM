@@ -1,0 +1,24 @@
+# volumes to managed by docker
+volumes:
+  prodcts-db-vol: 
+
+# containers to run by docker
+services:   
+  db:
+    image: mysql:8
+    container_name: my-sql
+    environment:
+      MYSQL_ROOT_PASSWORD: manager
+    volumes:
+      - prodcts-db-vol:/var/lib/mysql
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql
+
+  api:
+    build: backend
+    container_name: prod-api
+    depends_on:
+      - db
+    ports:
+      - 3000:3000
+      
+
